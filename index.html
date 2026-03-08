@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Array sorting and mapping in</title>
+</head>
+
+<body>
+    <button onclick="ascending()">Ascending</button>
+    <button onclick="descending()">Descending</button>
+    <p id="result"></p>
+    <script>
+        var points = [67, 110, 88, 87, 21, 99];
+        document.getElementById("result").innerHTML = points;
+        function ascending() {
+            points.sort(function (a, b) {
+                return a - b;
+            });
+            document.getElementById("result").innerHTML = points;
+        }
+        function descending() {
+            points.sort(function (a, b) {
+                return b - a;
+            });
+            document.getElementById("result").innerHTML = points;
+        }
+    </script>
+</body>
+
+</html>
